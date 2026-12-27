@@ -104,8 +104,9 @@ Para atualizar sua cópia local depois, use `git pull` (a nuvem faz commits no r
 
 Edite a linha `cron` em `.github/workflows/monitor.yml`. Exemplo de 15 em 15 minutos:
 `"*/15 * * * *"`. No modo local, use `INTERVAL_MINUTES`.
-Mesmo sem mudanças, o monitor envia periodicamente um status completo com username,
-Display Name, avatar, amizades, seguidores e usuários seguidos.
+Mesmo sem mudanças, o monitor envia um status completo com username, Display Name, avatar,
+amizades, seguidores e usuários seguidos. No GitHub Actions, esse status é enviado uma vez por
+hora; no modo local, o padrão é uma vez por dia (`HEARTBEAT_HOURS` no `.env`).
 
 ## 8. Limitações
 
@@ -118,9 +119,9 @@ Display Name, avatar, amizades, seguidores e usuários seguidos.
 - **Só o saldo é visível.** Se alguém deixa de seguir e outra pessoa começa a seguir entre duas
   verificações, a contagem não muda e nada é detectado. O mesmo vale para amigos.
 - **Não há como saber quem** entrou ou saiu.
-- **Última verificação:** sem mudanças, `last_check` é gravado uma vez por dia
-  (`HEARTBEAT_HOURS`) para não gerar um commit a cada 5 minutos. O horário de cada execução
-  fica nos logs do Actions.
+- **Última verificação:** sem mudanças, `last_check` é gravado uma vez por hora no GitHub
+  Actions e uma vez por dia no modo local padrão, evitando um commit a cada 5 minutos. O horário
+  de cada execução fica nos logs do Actions.
 - **Duplicidade:** cada mudança é registrada uma vez e marcada após o envio. Num caso raro
   (o envio funciona, mas salvar o estado no GitHub falha), o alerta pode se repetir.
 - O Roblox pode mudar as APIs. Se isso acontecer, a execução falha e o GitHub avisa por e-mail,

@@ -37,6 +37,7 @@ jobs:
           ROBLOX_USERNAME: ${{ vars.ROBLOX_USERNAME || 'rmejnfhhfhjfdkfhg' }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TIMEZONE: America/Sao_Paulo
+          HEARTBEAT_HOURS: "1"
         run: python main.py
 
       - name: Salvar estado
