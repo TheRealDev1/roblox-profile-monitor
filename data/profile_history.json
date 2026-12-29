@@ -3,12 +3,24 @@
   "user_id": 4152480070,
   "configured_username": "rmejnfhhfhjfdkfhg",
   "username": "Andrielibrgs",
-  "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A5B3BA5EAA2CF9935EB092B7E5639A1A-Png/150/150/AvatarHeadshot/Png/noFilter",
+  "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-84470473D32EFE70150A2B5B16742C8E-Png/150/150/AvatarHeadshot/Png/noFilter",
   "display_name": "onlyyours",
-  "friends": 8,
+  "friends": 9,
   "followers": 53,
   "following": 2,
-  "last_check": "2026-12-29T11:35:07+00:00",
+  "last_check": "2026-12-29T19:04:37+00:00",
   "status_pending": false,
-  "history": []
+  "history": [
+    {
+      "id": "9a7446b0a95d4c6f89764d4bee963f18",
+      "type": "friends",
+      "old": 8,
+      "new": 9,
+      "timestamp": "2026-12-29T19:04:37+00:00",
+      "sent": true,
+      "difference": 1,
+      "user_id": 4152480070,
+      "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-84470473D32EFE70150A2B5B16742C8E-Png/150/150/AvatarHeadshot/Png/noFilter"
+    }
+  ]
 }
