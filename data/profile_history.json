@@ -5,10 +5,10 @@
   "username": "Andrielibrgs",
   "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AF3EC7F0264A323E2387B5407FE04636-Png/150/150/AvatarHeadshot/Png/noFilter",
   "display_name": "onlyyours",
-  "friends": 9,
+  "friends": 5,
   "followers": 53,
   "following": 2,
-  "last_check": "2027-01-01T18:21:21+00:00",
+  "last_check": "2027-01-01T23:53:44+00:00",
   "status_pending": false,
   "history": [
     {
@@ -21,6 +21,17 @@
       "difference": 1,
       "user_id": 4152480070,
       "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-84470473D32EFE70150A2B5B16742C8E-Png/150/150/AvatarHeadshot/Png/noFilter"
+    },
+    {
+      "id": "5e790554d0d14850801aab5d222c2833",
+      "type": "friends",
+      "old": 9,
+      "new": 5,
+      "timestamp": "2027-01-01T23:53:44+00:00",
+      "sent": true,
+      "difference": -4,
+      "user_id": 4152480070,
+      "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AF3EC7F0264A323E2387B5407FE04636-Png/150/150/AvatarHeadshot/Png/noFilter"
     }
   ]
 }
